@@ -50,4 +50,3 @@ This repository contains the complete implementation, exported HTML report, envi
 * [x] Notebook saved and executed end-to-end as `PR3.ipynb` with outputs intact
 * [x] Environment dependencies exported to `requirements.txt`
 * [x] Repository documented with `README.md`
-* [ ] Video walk-through recorded demonstrating notebook cells, outputs, visualizations, and findings
